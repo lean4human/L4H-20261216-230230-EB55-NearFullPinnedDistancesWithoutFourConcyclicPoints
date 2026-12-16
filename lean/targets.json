@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230230-EB55-NearFullPinnedDistancesWithoutFourConcyclicPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a24cb72090f5bbe4c5fb9f54bd0155b7d1f774ebc65e7e4830adf4d83c24caf0",
+      "source": {
+        "revision": "3a9ea9939bf5de648b12d8e3d3809a38e95c05a2",
+        "path": "README.md",
+        "sha256": "5d92eee4b137f2ee0b26939d189dfe89b29d2f034e220102c91c4510d55a17f9",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 530, the question about nearly as many distinct distances from one point as there are points, followed by the remark that the elementary lower bound should improve substantially.",
+        "prior_credit": "Erdős posed the near-full question. Aletheia found two-axis counterexamples, documented by Tony Feng and coauthors in Section 3.1, Theorem 3. The construction has collinear triples."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, is there a nonnegative integer $N$ such that for every $n\\ge N$ and every such set $A$, some $x\\in A$ satisfies $d_A(x)>(1-\\varepsilon)n$?",
+          "title": "Erdős’s near-full pinned distance question without four concyclic points",
+          "value": "The formal statement fixes a uniform threshold for each error tolerance and counts the distances seen from a single point. It gives the later counterexamples a precise statement to refute."
+        },
+        "zh": {
+          "statement": "是否对每个实数 $\\varepsilon>0$，都存在非负整数 $N$，使得对每个 $n\\ge N$ 以及每个这样的点集 $A$，都存在 $x\\in A$ 满足 $d_A(x)>(1-\\varepsilon)n$？",
+          "title": "埃尔德什关于无四点共圆时单点能否看到接近全部距离数的问题",
+          "value": "形式化命题为每个误差容许量规定统一的点数门槛，并从单个点计数不同距离，从而明确后来的反例所否证的命题。"
+        }
+      }
+    }
+  }
 }
